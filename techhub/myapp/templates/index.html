@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Home{% endblock %}
+{% block content %}
+
+<!-- Hero Section -->
+<div class="p-5 mb-4 bg-dark text-white rounded-4 shadow-lg">
+    <div class="container py-5 text-center">
+        <h1 class="display-4 fw-bold">Welcome to TechHub</h1>
+        <p class="fs-5 mt-3">
+            A hub of computational innovation, bringing together modern tools
+            from across the tech world so you can use them comfortably
+            at the tap of a button.
+        </p>
+        <a href="{% url 'services' %}" class="btn btn-primary btn-lg mt-3 px-4">
+            Explore Services
+        </a>
+    </div>
+</div>
+
+<!-- Features Section -->
+<div class="row text-center mt-5">
+
+    <div class="col-md-4 mb-4">
+        <div class="card shadow h-100 border-0">
+            <div class="card-body">
+                <h5 class="card-title fw-bold">🚀 Fast Performance</h5>
+                <p class="card-text">
+                    Experience lightning-fast tools optimized for productivity and efficiency.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+        <div class="card shadow h-100 border-0">
+            <div class="card-body">
+                <h5 class="card-title fw-bold">🔐 Secure Platform</h5>
+                <p class="card-text">
+                    Built with modern security practices to protect your data and workflow.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+        <div class="card shadow h-100 border-0">
+            <div class="card-body">
+                <h5 class="card-title fw-bold">⚙️ Smart Tools</h5>
+                <p class="card-text">
+                    Access intelligent tools designed to simplify your digital experience.
+                </p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}
+
